@@ -1,5 +1,6 @@
 ## MongoDB를 이용하여 채팅, 채팅방, 유저접속상태 데이터 관리
 담당 : 김주현
+
 ![image](https://user-images.githubusercontent.com/58140426/222030202-f8accb71-ea45-4951-ad4d-7bdfccfd1af6.png)
 
 **NoSQL 을 선택**
