@@ -36,6 +36,6 @@ Service 단에서 RoomRepository를 사용하고 있었고 확장성을 고려�
 
 <img src="https://user-images.githubusercontent.com/58140426/222030895-cb1dbf75-ea92-4a37-857f-4e9ab390b762.png" width="720">
 
-> MongoTemplate 활용
 <img src="https://user-images.githubusercontent.com/58140426/223023856-0ad040dc-7bf6-4be5-bdef-3eb5a634b0bb.png" width="720">
+> MongoTemplate 활용
 
