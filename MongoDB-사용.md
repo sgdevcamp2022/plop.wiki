@@ -35,3 +35,7 @@ MongoRepository의 메소드 명명 규칙으로 최소한의 CRUD를 사용할 
 Service 단에서 RoomRepository를 사용하고 있었고 확장성을 고려해 다형성을 통해 RoomRepository를 그대로 가져가고 싶었기에 MongoTemplate를 사용하는 구현 클래스를 만들어 사용하기로 하였습니다.
 
 <img src="https://user-images.githubusercontent.com/58140426/222030895-cb1dbf75-ea92-4a37-857f-4e9ab390b762.png" width="720">
+
+> MongoTemplate 활용
+<img src="https://user-images.githubusercontent.com/58140426/223023856-0ad040dc-7bf6-4be5-bdef-3eb5a634b0bb.png" width="720">
+
