@@ -21,6 +21,10 @@
 
 <br>
 
+### 쿼리문 사용 기록
+[https://javapp.tistory.com/308](https://javapp.tistory.com/308)
+<br>
+
 ### MongoRepository와 MongoTemplate 함께 사용하기
 
 DB 접근 방법으로 MongoTemplate과 QueryDSL를 쓰는 방법이 있었습니다.
